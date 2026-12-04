@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.salamash.itplan",
+      "sha256_cert_fingerprints": ["60:71:32:DA:77:4B:FB:C2:14:B2:9D:10:BF:7F:5C:D3:B0:14:4A:05:73:C5:AE:75:5D:9F:3A:95:50:E5:E4:E7"]
+    }
+  }
+]
